@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shashi Vardhan — Financial Analyst and Junior FP&A portfolio. Financial modelling, business analysis and data-driven decision support.">
+  <title>Shashi Vardhan | Financial Analyst & FP&A</title>
+  <style>
+    :root {
+      --forest:#12372b; --forest-2:#1b4a39; --mint:#dcebe2; --lime:#c6df9b;
+      --ink:#18251f; --muted:#65736b; --paper:#f7f8f4; --white:#fff;
+      --line:#e3e9e3; --gold:#d5b66b; --shadow:0 18px 50px rgba(18,55,43,.09);
+      --radius:22px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:850;letter-spacing:.04em;color:var(--forest);font-size:15px}
+    .brand span{color:#8aa66b}
+    .navlinks{display:flex;gap:25px;color:#53635a;font-size:13px;font-weight:650}
+    .navlinks a:hover{color:var(--forest)}
+    .nav-cta{border:1px solid #cbd8ce;padding:10px 16px;border-radius:999px;font-size:12px;font-weight:750;color:var(--forest)}
+    .hero{background:var(--forest);color:white;border-radius:30px;overflow:hidden;position:relative;padding:76px 7.2%;min-height:480px;display:flex;align-items:center}
+    .hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-80px;top:-120px;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}
+    .hero:after{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:rgba(198,223,155,.08);right:100px;bottom:-150px;filter:blur(4px)}
+    .hero-content{max-width:690px;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#d7e7d9;font-size:11px;text-transform:uppercase;letter-spacing:.17em;font-weight:800;margin-bottom:23px}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px rgba(198,223,155,.12)}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.055em;font-weight:760;max-width:760px}
+    h1 em{font-style:normal;color:var(--lime)}
+    .hero-sub{font-size:17px;color:#d4e0d8;max-width:610px;margin-top:23px;line-height:1.8}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+    .btn{padding:13px 19px;border-radius:999px;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;transition:.2s}
+    .btn-primary{background:var(--lime);color:#1d3325}.btn-primary:hover{transform:translateY(-2px);background:#d7eba9}
+    .btn-ghost{border:1px solid rgba(255,255,255,.3);color:white}.btn-ghost:hover{background:rgba(255,255,255,.08)}
+    .hero-note{margin-top:42px;color:#a9c1b2;font-size:11px;letter-spacing:.04em}
+    section{padding:88px 0}
+    .section-top{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+    .kicker{color:#78916e;font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+    h2{font-size:clamp(30px,4vw,43px);line-height:1.12;letter-spacing:-.04em;color:var(--forest)}
+    .section-intro{max-width:470px;color:var(--muted);font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}
+    .panel{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:0 8px 30px rgba(18,55,43,.025)}
+    .about-copy{font-size:15px;color:#536159;line-height:1.9}
+    .about-copy strong{color:var(--forest)}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact{background:#f4f7f2;border-radius:16px;padding:18px}
+    .fact b{display:block;color:var(--forest);font-size:14px;margin-bottom:5px}
+    .fact span{font-size:11px;color:var(--muted)}
+    .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .skill{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;min-height:150px}
+    .skill-num{font-size:11px;color:#91a486;font-weight:850;letter-spacing:.1em}
+    .skill h3{font-size:16px;color:var(--forest);margin:16px 0 7px}
+    .skill p{font-size:12px;color:var(--muted);line-height:1.7}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .project{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;display:flex;flex-direction:column;min-height:230px}
+    .project-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+    .project-type{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#78916e;font-weight:850}
+    .status{font-size:10px;background:#f2f4ef;color:#6d786e;padding:6px 10px;border-radius:99px;font-weight:750;white-space:nowrap}
+    .project h3{font-size:19px;color:var(--forest);margin:18px 0 9px}
+    .project p{font-size:13px;color:var(--muted);line-height:1.75}
+    .project .focus{margin-top:auto;padding-top:20px;color:#45624e;font-size:11px;font-weight:750}
+    .experience{display:grid;grid-template-columns:190px 1fr;gap:25px;padding:27px 0;border-top:1px solid var(--line)}
+    .date{font-size:12px;color:#829080;font-weight:750}
+    .role{font-size:19px;color:var(--forest);font-weight:800}
+    .company{font-size:13px;color:#738077;margin-top:3px}
+    .experience ul{margin:13px 0 0 18px;color:#58665d;font-size:13px;line-height:1.9}
+    .education-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .edu{background:white;border:1px solid var(--line);border-radius:18px;padding:23px}
+    .edu small{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#8a9a80;font-weight:850}
+    .edu h3{font-size:17px;color:var(--forest);margin:10px 0 5px}
+    .edu p{font-size:12px;color:var(--muted)}
+    .contact{background:var(--forest);color:white;border-radius:28px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .contact h2{color:white;max-width:520px}
+    .contact p{color:#c2d2c7;font-size:13px;margin-top:12px}
+    .contact-links{display:flex;flex-direction:column;gap:12px;min-width:190px}
+    .contact-links a{font-size:13px;color:#e0ebdf;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:9px}
+    footer{padding:28px 0 36px;color:#849087;font-size:11px;display:flex;justify-content:space-between;gap:15px}
+    .tagline{color:#a4b9aa}
+    @media(max-width:800px){.navlinks{display:none}.hero{padding:55px 28px;min-height:440px}.about-grid{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr 1fr}.section-top{display:block}.section-intro{margin-top:15px}.contact{display:block;padding:35px 27px}.contact-links{margin-top:25px}.experience{grid-template-columns:1fr;gap:8px}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.nav{height:68px}.nav-cta{font-size:11px;padding:9px 12px}.hero{border-radius:22px}.hero-sub{font-size:15px}.skill-grid,.project-grid,.education-grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}section{padding:65px 0}.panel{padding:22px}footer{display:block}footer span{display:block;margin-top:8px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#home">SHASHI <span>VARDHAN</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Capabilities</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a>
+    </nav>
+    <a class="nav-cta" href="#contact">LET'S CONNECT ↗</a>
+  </header>
+
+  <main>
+    <div class="wrap" id="home">
+      <section class="hero">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="dot"></span> FINANCIAL ANALYST · JUNIOR FP&A</div>
+          <h1>Making numbers<br>make <em>business sense.</em></h1>
+          <p class="hero-sub">I’m Shashi Vardhan — an aspiring finance professional interested in financial analysis, planning and forecasting, and turning business data into clear, actionable insights.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">EXPLORE MY WORK ↗</a>
+            <a class="btn btn-ghost" href="#contact">GET IN TOUCH</a>
+          </div>
+          <p class="hero-note">FINANCE · BUSINESS ANALYSIS · DATA · DECISION SUPPORT</p>
+        </div>
+      </section>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-top">
+          <div><div class="kicker">01 / A LITTLE ABOUT ME</div><h2>Curious about the<br>story behind the numbers.</h2></div>
+          <p class="section-intro">A technology and finance education, with a growing focus on financial planning, business performance and analytical problem-solving.</p>
+        </div>
+        <div class="about-grid">
+          <div class="panel">
+            <p class="about-copy">I have completed a <strong>B.Tech in CSM</strong> and a <strong>BBA in Finance</strong>. My interest in business, investing and financial markets led me to focus my career on Financial Analyst and Junior FP&A opportunities. I enjoy working with data, understanding what drives performance, and communicating findings in a practical way.<br><br>Alongside my academic background, I have gained exposure to business analysis, spreadsheet-based analysis, reporting and dashboard work. I am continuing to build practical finance projects to strengthen my ability to support business decisions.</p>
+          </div>
+          <div class="panel facts">
+            <div class="fact"><b>Financial Analysis</b><span>Performance, trends and insights</span></div>
+            <div class="fact"><b>FP&A</b><span>Budgeting and forecasting foundations</span></div>
+            <div class="fact"><b>Data & Reporting</b><span>Excel, SQL and Power BI learning</span></div>
+            <div class="fact"><b>Business Thinking</b><span>Connecting data with decisions</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" style="background:#eef2ec">
+      <div class="wrap">
+        <div class="section-top">
+          <div><div class="kicker">02 / CAPABILITIES</div><h2>Tools and areas<br>I’m building on.</h2></div>
+          <p class="section-intro">A developing toolkit across finance, analytics and business reporting. I’ll update this section as I complete and validate each project.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill"><span class="skill-num">01</span><h3>Financial Analysis</h3><p>Financial statement understanding, ratio analysis, profitability and performance review.</p></article>
+          <article class="skill"><span class="skill-num">02</span><h3>FP&A Foundations</h3><p>Budgeting, forecasting, variance analysis, financial planning and KPI tracking.</p></article>
+          <article class="skill"><span class="skill-num">03</span><h3>Data & Visualisation</h3><p>Excel, SQL, Power BI, Python and dashboard-based reporting.</p></article>
+          <article class="skill"><span class="skill-num">04</span><h3>Business Modelling</h3><p>Financial modelling, assumptions, scenario analysis and business drivers.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-top">
+          <div><div class="kicker">03 / SELECTED WORK</div><h2>Projects with a<br>business point of view.</h2></div>
+          <p class="section-intro">These are the portfolio projects planned for development. Each project will include its objective, dataset, methodology, outputs and business recommendations once completed.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project"><div class="project-head"><span class="project-type">FP&A · Planning</span><span class="status">Planned</span></div><h3>Budget vs Actual Analysis</h3><p>Build a monthly budget-versus-actual model, quantify key variances, identify their drivers and prepare a concise management commentary.</p><div class="focus">OUTPUT · Variance model + management report</div></article>
+          <article class="project"><div class="project-head"><span class="project-type">Financial Modelling</span><span class="status">Planned</span></div><h3>Integrated 3-Statement Model</h3><p>Develop linked income statement, balance sheet and cash flow projections using clearly documented assumptions and supporting schedules.</p><div class="focus">OUTPUT · Excel model + assumptions guide</div></article>
+          <article class="project"><div class="project-head"><span class="project-type">Business Intelligence</span><span class="status">Planned</span></div><h3>Financial Performance Dashboard</h3><p>Create a dashboard to monitor revenue, gross margin, operating expenses and profitability trends, with clear KPI definitions.</p><div class="focus">OUTPUT · Power BI dashboard + insights</div></article>
+          <article class="project"><div class="project-head"><span class="project-type">Forecasting</span><span class="status">Planned</span></div><h3>Revenue Forecast & Scenarios</h3><p>Build a driver-based forecast with base, upside and downside cases to understand how business assumptions affect expected revenue.</p><div class="focus">OUTPUT · Forecast model + scenario summary</div></article>
+          <article class="project"><div class="project-head"><span class="project-type">Operational Finance</span><span class="status">Planned</span></div><h3>Manufacturing Unit Economics</h3><p>Analyse unit costs, contribution margin and break-even performance to understand the financial impact of operating decisions.</p><div class="focus">OUTPUT · Unit economics model + recommendations</div></article>
+          <article class="project"><div class="project-head"><span class="project-type">Company Analysis</span><span class="status">Planned</span></div><h3>Company Financial Analysis</h3><p>Review a listed company’s financial statements, calculate key ratios, evaluate trends and communicate the main strengths and risks.</p><div class="focus">OUTPUT · Company analysis report</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" style="background:#eef2ec">
+      <div class="wrap">
+        <div class="section-top"><div><div class="kicker">04 / EXPERIENCE</div><h2>Learning through<br>real work.</h2></div><p class="section-intro">Experience working with data, teams and reporting workflows in a business analysis environment.</p></div>
+        <div class="experience">
+          <div class="date">APR 2026 — OCT 2026</div>
+          <div><div class="role">Business Analyst Intern</div><div class="company">Ozibook · Business Analysis</div>
+            <ul>
+              <li>Worked on data cleaning and analysis using spreadsheets and Python-based workflows.</li>
+              <li>Contributed to a financial model and supporting quantitative analysis.</li>
+              <li>Developed a low-code dashboard using Dash and Plotly.</li>
+              <li>Coordinated a seven-member cross-functional team and supported meeting documentation, action tracking and reporting.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="section-top"><div><div class="kicker">05 / EDUCATION & LEARNING</div><h2>Building a foundation<br>for finance.</h2></div><p class="section-intro">Academic qualifications across computing and finance, complemented by ongoing professional learning.</p></div>
+        <div class="education-grid">
+          <article class="edu"><small>Undergraduate · 2026</small><h3>B.Tech — CSM</h3><p>JNTUH University College of Engineering, Wanaparthy</p></article>
+          <article class="edu"><small>Undergraduate · 2026</small><h3>BBA — Finance</h3><p>KL University (KLEF)</p></article>
+          <article class="edu"><small>Professional learning · In progress</small><h3>Financial Modelling & AI</h3><p>IMS Proschool — FM.AI programme</p></article>
+          <article class="edu"><small>Additional learning</small><h3>Data Analytics</h3><p>SQL, Python, Excel and Power BI learning</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="padding-top:20px">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="kicker" style="color:#b5d08d">06 / CONTACT</div><h2>Let’s connect and talk about finance.</h2><p>Open to Financial Analyst and Junior FP&A opportunities.</p></div>
+          <div class="contact-links">
+            <!-- Replace these placeholders with your real contact details before publishing. -->
+            <a href="mailto:YOUR.EMAIL@example.com">YOUR.EMAIL@example.com ↗</a>
+            <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+            <a href="#" onclick="alert('Add your resume PDF and update this link before publishing.');return false;">Resume PDF · Add file ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Shashi Vardhan</span><span class="tagline">Financial Analysis · FP&A · Business Insight</span></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
